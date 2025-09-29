@@ -19,7 +19,7 @@
 from hashlib import sha1
 
 device='RMX3092'
-vendor='realme'
+vendor='oplus'
 
 lines = [ line for line in open('proprietary-files.txt', 'r') ]
 vendorPath = '../../../vendor/' + vendor + '/' + device + '/proprietary'

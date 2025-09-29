@@ -12,15 +12,15 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
 # Inherit from RMX3092 device
-$(call inherit-product, device/realme/RMX3092/device.mk)
+$(call inherit-product, device/oplus/RMX3092/device.mk)
 
-PRODUCT_DEVICE := Realme X7 5G
+PRODUCT_DEVICE := RMX3092
 PRODUCT_NAME := lineage_RMX3092
 PRODUCT_BRAND := Realme
 PRODUCT_MODEL := RMX3092
 PRODUCT_MANUFACTURER := Realme
 
-PRODUCT_GMS_CLIENTID_BASE := android-realme
+PRODUCT_GMS_CLIENTID_BASE := android-oplus
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
     PRIVATE_BUILD_DESC="sys_oplus_mssi_64_cn-user 11 RP1A.200720.011 1612759478108 release-keys"

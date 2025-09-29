@@ -100,7 +100,7 @@ on charger
     write /config/usb_gadget/g1/os_desc/use 1
     mkdir /config/usb_gadget/g1/strings/0x409 0770
     write /config/usb_gadget/g1/strings/0x409/serialnumber ${ro.serialno}
-    write /config/usb_gadget/g1/strings/0x409/manufacturer "realme"
+    write /config/usb_gadget/g1/strings/0x409/manufacturer "oplus"
     write /config/usb_gadget/g1/strings/0x409/product "RMX3092"
     mkdir /config/usb_gadget/g1/functions/hid.gs0
     mkdir /config/usb_gadget/g1/functions/ffs.adb

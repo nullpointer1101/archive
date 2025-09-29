@@ -148,7 +148,7 @@ PRODUCT_PACKAGES += \
     libhwc2onfbadapter
 
 PRODUCT_PACKAGES += \
-    vendor.realme.hardware.displayfeature@1.0.vendor
+    vendor.oplus.hardware.displayfeature@1.0.vendor
 
 # HotwordEnrollment
 PRODUCT_COPY_FILES += \
@@ -340,7 +340,7 @@ PRODUCT_PACKAGES += \
 
 # Fingerprint
 PRODUCT_PACKAGES += \
-    android.hardware.biometrics.fingerprint@2.3-service.realme
+    android.hardware.biometrics.fingerprint@2.3-service.oplus
 
 # Keylayouts
 PRODUCT_COPY_FILES += \
@@ -449,8 +449,8 @@ PRODUCT_PACKAGES += \
 
 # Mlipay
 PRODUCT_PACKAGES += \
-    vendor.realme.hardware.mlipay@1.1.vendor \
-    vendor.realme.hardware.mtdservice@1.2.vendor
+    vendor.oplus.hardware.mlipay@1.1.vendor \
+    vendor.oplus.hardware.mtdservice@1.2.vendor
 
 # WiFi Display
 PRODUCT_PACKAGES += \
@@ -494,7 +494,7 @@ PRODUCT_SOONG_NAMESPACES += \
     hardware/google/interfaces \
     hardware/google/pixel \
     hardware/mediatek \
-    hardware/realme
+    hardware/oplus
 
 # Inherit the proprietary files
-$(call inherit-product, vendor/realme/RMX3092/RMX3092-vendor.mk)
+$(call inherit-product, vendor/oplus/RMX3092/RMX3092-vendor.mk)
