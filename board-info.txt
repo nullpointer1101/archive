@@ -1,1 +1,1 @@
-require board=cannon|cannong
+require board=RMX3092|RMX3092g

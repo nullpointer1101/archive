@@ -14,7 +14,7 @@
 // limitations under the License.
 
 cc_binary {
-    name: "android.hardware.sensors@2.1-service.cannon-multihal",
+    name: "android.hardware.sensors@2.1-service.RMX3092-multihal",
     defaults: [
         "hidl_defaults",
     ],
@@ -26,8 +26,8 @@ cc_binary {
         "HalProxy.cpp",
         "HalProxyCallback.cpp",
     ],
-    init_rc: ["android.hardware.sensors@2.1-service.cannon-multihal.rc"],
-    vintf_fragments: ["android.hardware.sensors@2.1-cannon-multihal.xml"],
+    init_rc: ["android.hardware.sensors@2.1-service.RMX3092-multihal.rc"],
+    vintf_fragments: ["android.hardware.sensors@2.1-RMX3092-multihal.xml"],
     header_libs: [
         "android.hardware.sensors@2.X-shared-utils",
     ],

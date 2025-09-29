@@ -4,12 +4,12 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.android.settingsproviders.cannon">
+    package="com.android.settingsproviders.RMX3092">
 
     <overlay
         android:isStatic="true"
         android:priority="850"
         android:requiredSystemPropertyName="ro.boot.hardware.sku"
-        android:requiredSystemPropertyValue="cannon"
+        android:requiredSystemPropertyValue="RMX3092"
         android:targetPackage="com.android.providers.settings" />
 </manifest>

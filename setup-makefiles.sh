@@ -8,8 +8,8 @@
 
 set -e
 
-DEVICE=cannon
-VENDOR=xiaomi
+DEVICE=RMX3092
+VENDOR=realme
 
 # Load extract_utils and do some sanity checks
 MY_DIR="${BASH_SOURCE%/*}"

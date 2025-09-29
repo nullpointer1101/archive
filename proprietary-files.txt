@@ -1,4 +1,4 @@
-# Unpinned blobs from cannong-user 12 SP1A.210812.016 V13.0.3.0.SJEMIXM release-keys
+# Unpinned blobs from RMX3092g-user 12 SP1A.210812.016 V13.0.3.0.SJEMIXM release-keys
 
 # APU
 vendor/lib64/APUWareApusysServer.so
@@ -615,11 +615,11 @@ vendor/etc/camera/CFR_para_M.bin
 vendor/etc/camera/CFR_para_T.bin
 vendor/etc/camera/CFR_para_UW.bin
 vendor/etc/camera/CFR_para_W.bin
-vendor/etc/camera/LDC_packdata_xiaomi_J22.dat
+vendor/etc/camera/LDC_packdata_realme_J22.dat
 vendor/etc/camera/almalence_sr_params_UW_upscale.config
 vendor/etc/camera/almalence_sr_params_tele.config
 vendor/etc/camera/almalence_sr_params_wide.config
-vendor/etc/camera/com.xiaomi.dcal.wd.golden
+vendor/etc/camera/com.realme.dcal.wd.golden
 vendor/etc/camera/libalfpc_tuning_J22.bin
 vendor/etc/camera/mibokeh_mt6853_opencl.bin
 vendor/etc/camera/mibokeh_mt6853_parameter.bin
@@ -1124,8 +1124,8 @@ vendor/lib64/vendor.nxp.hardware.nfc@1.1.so
 
 # Payment (Xiaomi)
 vendor/bin/mlipayd@1.1
-vendor/etc/init/vendor.xiaomi.hardware.mlipay@1.1-service.rc
--vendor/etc/vintf/manifest/manifest_vendor.xiaomi.hardware.mlipay.xml
+vendor/etc/init/vendor.realme.hardware.mlipay@1.1-service.rc
+-vendor/etc/vintf/manifest/manifest_vendor.realme.hardware.mlipay.xml
 vendor/lib64/libmlipay.so
 vendor/lib64/libmlipay@1.1.so
 vendor/lib64/libteeclientjni.so

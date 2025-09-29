@@ -82,7 +82,7 @@ int64_t msFromNs(int64_t nanos) {
 }
 
 bool patchXiaomiPickupSensor(V2_1::SensorInfo& sensor) {
-    if (sensor.typeAsString != "xiaomi pick up sensor") {
+    if (sensor.typeAsString != "realme pick up sensor") {
         return true;
     }
 

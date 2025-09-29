@@ -6,7 +6,7 @@
 
 LOCAL_PATH := $(call my-dir)
 
-ifeq ($(TARGET_DEVICE),cannon)
+ifeq ($(TARGET_DEVICE),RMX3092)
 include $(call all-subdir-makefiles,$(LOCAL_PATH))
 
 VENDOR_SYMLINKS := \

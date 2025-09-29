@@ -1,6 +1,6 @@
 # Device Tree for Redmi Note 9 5G and Redmi Note 9T
 
-The Redmi Note 9 5G (codenamed _"cannon"_) and Redmi Note 9T (codenamed _"cannong"_) are mid-range smartphones from Xiaomi.
+The Redmi Note 9 5G (codenamed _"RMX3092"_) and Redmi Note 9T (codenamed _"RMX3092g"_) are mid-range smartphones from Xiaomi.
 
 Copyright (C) 2023 LineageOS
 
@@ -23,4 +23,4 @@ Copyright (C) 2022 StatiX
 | Rear camera 2           | 8 MP, f/2.2, 118˚ (ultrawide), 1/4.0", 1.12µm            | 2 MP, f/2.4, (macro)                                     |
 | Rear camera 3           | 2 MP, f/2.4, (macro)                                     | 2 MP, f/2.4, (depth)                                     |
 | Front camera            | 13 MP, f/2.3, 29mm (standard), 1/3.1", 1.12µm            | 13 MP, f/2.3, 29mm (standard), 1/3.1", 1.12µm            |
-| Image                   | ![Redmi Note 9 5G](https://fdn2.gsmarena.com/vv/pics/xiaomi/xiaomi-redmi-note-9-5g-1.jpg) | ![Redmi Note 9T 5G](https://fdn2.gsmarena.com/vv/pics/xiaomi/xiaomi-redmi-note-9t-5g-1.jpg) |
+| Image                   | ![Redmi Note 9 5G](https://fdn2.gsmarena.com/vv/pics/realme/realme-redmi-note-9-5g-1.jpg) | ![Redmi Note 9T 5G](https://fdn2.gsmarena.com/vv/pics/realme/realme-redmi-note-9t-5g-1.jpg) |

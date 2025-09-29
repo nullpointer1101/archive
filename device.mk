@@ -148,7 +148,7 @@ PRODUCT_PACKAGES += \
     libhwc2onfbadapter
 
 PRODUCT_PACKAGES += \
-    vendor.xiaomi.hardware.displayfeature@1.0.vendor
+    vendor.realme.hardware.displayfeature@1.0.vendor
 
 # HotwordEnrollment
 PRODUCT_COPY_FILES += \
@@ -340,7 +340,7 @@ PRODUCT_PACKAGES += \
 
 # Fingerprint
 PRODUCT_PACKAGES += \
-    android.hardware.biometrics.fingerprint@2.3-service.xiaomi
+    android.hardware.biometrics.fingerprint@2.3-service.realme
 
 # Keylayouts
 PRODUCT_COPY_FILES += \
@@ -362,7 +362,7 @@ PRODUCT_PACKAGES += \
 
 # Light
 PRODUCT_PACKAGES += \
-    android.hardware.light-service.cannon
+    android.hardware.light-service.RMX3092
 
 # GNSS
 PRODUCT_COPY_FILES += \
@@ -384,7 +384,7 @@ PRODUCT_PACKAGES += \
 # Rootdir
 PRODUCT_PACKAGES += \
     fstab.mt6853 \
-    init.cannon.rc \
+    init.RMX3092.rc \
     init.connectivity.rc \
     init.modem.rc \
     init.mt6853.rc \
@@ -414,7 +414,7 @@ PRODUCT_COPY_FILES += \
 
 # Sensors
 PRODUCT_PACKAGES += \
-    android.hardware.sensors@2.1-service.cannon-multihal \
+    android.hardware.sensors@2.1-service.RMX3092-multihal \
     android.hardware.sensors@2.0.vendor
 
 PRODUCT_PACKAGES += \
@@ -449,8 +449,8 @@ PRODUCT_PACKAGES += \
 
 # Mlipay
 PRODUCT_PACKAGES += \
-    vendor.xiaomi.hardware.mlipay@1.1.vendor \
-    vendor.xiaomi.hardware.mtdservice@1.2.vendor
+    vendor.realme.hardware.mlipay@1.1.vendor \
+    vendor.realme.hardware.mtdservice@1.2.vendor
 
 # WiFi Display
 PRODUCT_PACKAGES += \
@@ -494,7 +494,7 @@ PRODUCT_SOONG_NAMESPACES += \
     hardware/google/interfaces \
     hardware/google/pixel \
     hardware/mediatek \
-    hardware/xiaomi
+    hardware/realme
 
 # Inherit the proprietary files
-$(call inherit-product, vendor/xiaomi/cannon/cannon-vendor.mk)
+$(call inherit-product, vendor/realme/RMX3092/RMX3092-vendor.mk)

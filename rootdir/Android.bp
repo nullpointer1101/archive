@@ -48,8 +48,8 @@ prebuilt_etc {
 }
 
 prebuilt_etc {
-    name: "init.cannon.rc",
-    src: "etc/init.cannon.rc",
+    name: "init.RMX3092.rc",
+    src: "etc/init.RMX3092.rc",
     sub_dir: "init/hw",
     vendor: true,
 }

@@ -497,7 +497,7 @@
     </string-array>
 
     <string-array name="config_disableApkUnlessMatchedSku_skus_list" translatable="false">
-        <item>cannong</item>
+        <item>RMX3092g</item>
     </string-array>
 
     <!-- True if the device supports Sustained Performance Mode -->
