@@ -5,9 +5,9 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/lineage_RMX3092.mk
+    $(LOCAL_DIR)/derp_RMX3092.mk
 
 COMMON_LUNCH_CHOICES := \
-    lineage_RMX3092-user \
-    lineage_RMX3092-userdebug \
-    lineage_RMX3092-eng
+    derp_RMX3092-user \
+    derp_RMX3092-userdebug \
+    derp_RMX3092-eng
