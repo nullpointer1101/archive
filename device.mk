@@ -62,4 +62,4 @@ PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)
 
 # Inherit the proprietary files
-$(call inherit-product, vendor/alps/oplus_mssi_64_cn/oplus_mssi_64_cn-vendor.mk)
+$(call inherit-product, vendor/oplus/RMX3092/RMX3092-vendor.mk)
